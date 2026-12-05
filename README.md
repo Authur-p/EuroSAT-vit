@@ -125,8 +125,8 @@ The notebook is organised in numbered sections (setup, data, model, training fun
 ### Install
 
 ```bash
-git clone https://github.com/Authur-p/eurosat-vit.git
-cd eurosat-vit
+git clone https://github.com/Authur-p/EuroSAT-vit.git
+cd EuroSAT-vit
 uv sync
 ```
 
@@ -140,7 +140,7 @@ Sections 6–8 re-run the tuning grid, the optimiser check and the 20% and 100% 
 
 ## Trained models
 
-The 12 final models (about 343 MB each) are attached to the [**v1.0 release**](https://github.com/Authur-p/eurosat-vit/releases/tag/v1.0).
+The 12 final models (about 343 MB each) are attached to the [**v1.0 release**](https://github.com/Authur-p/EuroSAT-vit/releases/tag/v1.0).
 
 | Budget | Files |
 |---|---|
