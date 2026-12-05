@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset (downloads automatically on first run)
+data/
+
+# Model weights: too large for git (343 MB each); published as a GitHub Release instead
+*.pt
+
+# Working notebook (the clean notebook is the published version)
+ViT_EuroSAT.ipynb
+
+# Group template: not our code, do not publish
+DL_template2.ipynb
+
+# uv's placeholder script (not used)
+main.py
+
+# Office/Windows temporary and system files
+~$*
+Thumbs.db
+desktop.ini
