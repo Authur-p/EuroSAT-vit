@@ -229,6 +229,7 @@ EuroSAT-vit/
 ├── vit_grid_b0.01.json  … b1.0.json       # E2: 8 tuning runs per budget (settings, history, best val loss)
 ├── vit_optimizer_check.json               # Adam vs SGD check
 ├── vit_results_finetune_lr1e-4_aug.json   # Training runs behind the 1% and 5% final models
+├── models/                               # The 12 trained .pt files (download from the release; not tracked by git)
 ├── vit_final_b0.01.json … b1.0.json       # E1: 3 seeds per budget with full test metrics
 ├── vit_robustness.json                    # E3: 12 models × 10 test sets
 │
@@ -293,7 +294,7 @@ The 12 final models (PyTorch `state_dict`s, about 343 MB each) are attached to t
 
 *Percentages are clean test accuracy. The 1% and 5% models keep the name `vit_best_*` because their winning setting was identical to the earlier baseline runs; those saved models were re-tested rather than retrained (notebook Section 8.2).*
 
-**Using them with the notebook:** put the `vit_final_*` files in the repository folder, and the `vit_best_*` files in a folder named `vit_results_finetune_lr1e-4_aug` **next to** the repository folder.
+**Using them with the notebook:** create a folder named `models` inside the repository folder and put all 12 `.pt` files in it. The notebook loads and saves every model there (`MODEL_DIR = "models"`).
 
 **Using a model on its own:**
 ```python
